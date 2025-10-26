@@ -1,0 +1,146 @@
+import { Problem, DailySchedule, Stats } from '../types';
+
+export const mockProblems: Problem[] = [
+  {
+    id: '1',
+    title: 'Two Sum',
+    platform: 'LeetCode',
+    difficulty: 'Easy',
+    tags: ['Array', 'Hash Table'],
+    dateSolved: '2024-01-15',
+    notes: 'Used hash map for O(n) solution',
+    revisitDate: '2024-01-20',
+    revisitStatus: 'completed',
+    timeSpent: 15,
+  },
+  {
+    id: '2',
+    title: 'Longest Substring Without Repeating Characters',
+    platform: 'LeetCode',
+    difficulty: 'Medium',
+    tags: ['String', 'Sliding Window'],
+    dateSolved: '2024-01-16',
+    notes: 'Sliding window technique with hash set',
+    revisitDate: '2024-01-21',
+    revisitStatus: 'pending',
+    timeSpent: 45,
+  },
+  {
+    id: '3',
+    title: 'Binary Tree Level Order Traversal',
+    platform: 'LeetCode',
+    difficulty: 'Medium',
+    tags: ['Tree', 'BFS'],
+    dateSolved: '2024-01-17',
+    notes: 'Used queue for BFS traversal',
+    revisitDate: '2024-01-22',
+    revisitStatus: 'needs-rework',
+    timeSpent: 30,
+  },
+  {
+    id: '4',
+    title: 'Maximum Subarray',
+    platform: 'LeetCode',
+    difficulty: 'Medium',
+    tags: ['Array', 'DP'],
+    dateSolved: '2024-01-18',
+    notes: "Kadane's algorithm implementation",
+    revisitDate: '2024-01-23',
+    revisitStatus: 'pending',
+    timeSpent: 25,
+  },
+  {
+    id: '5',
+    title: 'Climbing Stairs',
+    platform: 'LeetCode',
+    difficulty: 'Easy',
+    tags: ['DP'],
+    dateSolved: '2024-01-19',
+    notes: 'Fibonacci pattern with DP',
+    revisitDate: '2024-01-24',
+    revisitStatus: 'pending',
+    timeSpent: 20,
+  },
+];
+
+export const mockDailySchedules: DailySchedule[] = [
+  {
+    id: '1',
+    date: '2024-01-15',
+    goals: {
+      problemsToSolve: 3,
+      problemsToRevisit: 2,
+      timeGoal: 120,
+    },
+    completed: {
+      problemsSolved: 3,
+      problemsRevisited: 2,
+      timeSpent: 115,
+      notes: 'Good progress on array problems',
+    },
+    isComplete: true,
+  },
+  {
+    id: '2',
+    date: '2024-01-16',
+    goals: {
+      problemsToSolve: 2,
+      problemsToRevisit: 1,
+      timeGoal: 90,
+    },
+    completed: {
+      problemsSolved: 2,
+      problemsRevisited: 1,
+      timeSpent: 85,
+      notes: 'Focused on sliding window technique',
+    },
+    isComplete: true,
+  },
+  {
+    id: '3',
+    date: '2024-01-17',
+    goals: {
+      problemsToSolve: 2,
+      problemsToRevisit: 3,
+      timeGoal: 100,
+    },
+    completed: {
+      problemsSolved: 1,
+      problemsRevisited: 2,
+      timeSpent: 75,
+      notes: 'Struggled with tree traversal',
+    },
+    isComplete: false,
+  },
+];
+
+export const mockStats: Stats = {
+  totalProblemsSolved: 5,
+  totalProblemsRevisited: 5,
+  currentStreak: 2,
+  longestStreak: 5,
+  problemsByDifficulty: {
+    easy: 2,
+    medium: 3,
+    hard: 0,
+  },
+  problemsByPlatform: {
+    LeetCode: 5,
+    Codeforces: 0,
+    HackerRank: 0,
+  },
+  problemsByTag: {
+    Array: 2,
+    'Hash Table': 1,
+    String: 1,
+    'Sliding Window': 1,
+    Tree: 1,
+    BFS: 1,
+    DP: 2,
+  },
+  weeklyProgress: [
+    { week: '2024-W03', problemsSolved: 5, problemsRevisited: 5 },
+    { week: '2024-W02', problemsSolved: 8, problemsRevisited: 6 },
+    { week: '2024-W01', problemsSolved: 6, problemsRevisited: 4 },
+  ],
+};
